@@ -1,0 +1,6 @@
+2025-09-28 21:46:28.803571-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "USERS" not found (this database is empty); SQL statement:
+insert into users (created_at,email,full_name,password,updated_at,id) values (?,?,?,?,?,default) [42104-232]
+2025-09-28 21:48:04.955812-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "insert into [*]user (created_at,email,full_name,password,updated_at,id) values (?,?,?,?,?,default)"; expected "identifier"; SQL statement:
+insert into user (created_at,email,full_name,password,updated_at,id) values (?,?,?,?,?,default) [42001-232]
